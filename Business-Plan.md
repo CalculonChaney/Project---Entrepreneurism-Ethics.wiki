@@ -148,4 +148,4 @@ Our focus is the data generating user, collating data in easy to use formats for
 
 ## Slogan
 
-    > Control and monitor the information marketers see.
+    ***Control and monitor the information marketers see.***
