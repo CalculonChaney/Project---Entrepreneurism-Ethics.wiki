@@ -129,9 +129,9 @@ Oscar Alonso is a Computer Science major at Cal State University of East Bay, wh
 
 ### Turm's and Condition OKRs
 
-1. Increase data collection and analysis by X%
+1. Increase data collection and analysis by 40%
 - Develop X new automated data collection and analysis tools
-- Accommodate data growth and increase data storage capacity by X%
+- Accommodate data growth and increase data storage capacity by 40%
 - Create X new services and data products
 2. Maintain at least 20% Weekly User Interactions
 - Quarterly quality of life improvement releases
