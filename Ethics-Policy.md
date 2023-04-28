@@ -8,7 +8,7 @@
 
 - Prioritize security. : As a company entrusted with the personal information of many users, protecting user data is a top priority for us. We are committed to safeguarding our user’s information and preventing any unauthorized disclosure or misuse. We will protect the users data by ensuring the security of our systems and network. We will establish strong security protocols to prevent unauthorized access and data breaches. We will include measures such as firewalls, security audits, and access controls. Through these efforts, we aim to send a clear message to our users that their data is safe with us.
 
--Verify data quality. : We will ensure that data is accurate and up-to-date. Data quality impacts accuracy and reliability of our company. To ensure data integrity we will maintain high standards for the policies and procedures governing the collection, storage, and management of data. This initiative will help us establish a standard of excellence and set us apart from our competitors in the industry.
+- Verify data quality. : We will ensure that data is accurate and up-to-date. Data quality impacts accuracy and reliability of our company. To ensure data integrity we will maintain high standards for the policies and procedures governing the collection, storage, and management of data. This initiative will help us establish a standard of excellence and set us apart from our competitors in the industry.
 
 
 
